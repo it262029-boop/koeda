@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home|koeda</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/destyle.css/destyle.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.min.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a class="header__logo" href="index.html" aria-label="koeda トップ"
+          ><img src="./images/koeda-logo.svg" alt="koeda"
+        /></a>
+        <nav class="g-nav" aria-label="メインナビゲーション">
+          <ul class="g-nav__list">
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="index.html">Home</a>
+            </li>
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="concept.html">Concept</a>
+            </li>
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="works.html">Works</a>
+            </li>
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="about.html">About</a>
+            </li>
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="#news">News</a>
+            </li>
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="#rental">Rent・Buy</a>
+            </li>
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="#order">Order</a>
+            </li>
+          </ul>
+        </nav>
+        <details class="menu">
+          <summary class="menu__button">
+            <span class="menu__icon" aria-hidden="true"></span>
+          </summary>
+          <nav class="menu__nav" aria-label="モバイルナビゲーション">
+            <ul class="menu__list">
+              <li class="menu__item">
+                <a class="menu__link" href="index.html">Home</a>
+              </li>
+              <li class="menu__item">
+                <a class="menu__link" href="concept.html">Concept</a>
+              </li>
+              <li class="menu__item">
+                <a class="menu__link" href="works.html">Works</a>
+              </li>
+              <li class="menu__item">
+                <a class="menu__link" href="about.html">About</a>
+              </li>
+              <li class="menu__item">
+                <a class="menu__link" href="#news">News</a>
+              </li>
+              <li class="menu__item">
+                <a class="menu__link" href="#rental">Rent・Buy</a>
+              </li>
+              <li class="menu__item">
+                <a class="menu__link" href="#order">Order</a>
+              </li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero" aria-label="koedaの作品">
+        <div class="hero__inner">
+          <picture class="hero__pic">
+            <source
+              media="(width >= 740px)"
+              srcset="./images/hero-main-pc.webp"
+            />
+            <source srcset="./images/hero-main-mobile.webp" />
+            <img src="./images/hero-main-pc.webp" alt="" />
+          </picture>
+        </div>
+      </section>
+
+      <section class="concept" id="concept">
+        <div class="concept__inner">
+          <h1 class="concept__title">Concept</h1>
+          <div class="concept__content">
+            <img
+              class="concept__image"
+              src="./images/concept-thum-pic.webp"
+              alt=""
+            />
+            <p class="concept__text">
+              全てを包み込み、無心に没入できる世界を創っています
+            </p>
+          </div>
+          <a class="btn" href="#"
+            >more <span class="btn__arrow" aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+
+      <section class="works" id="works">
+        <div class="works__inner">
+          <h2 class="works__title">Works</h2>
+          <div class="works__viewport">
+            <div class="works__track">
+              <ul class="works__list">
+                <li class="works__item">
+                  <article class="card">
+                    <a
+                      class="card__link"
+                      href="./work-single.html"
+                      aria-label="作品画像01の詳細を見る"
+                    >
+                      <div class="card__pic">
+                        <img src="./images/works-item01.webp" alt="" />
+                      </div>
+                    </a>
+                  </article>
+                </li>
+                <li class="works__item">
+                  <article class="card">
+                    <a
+                      class="card__link"
+                      href="./work-single.html"
+                      aria-label="作品画像02の詳細を見る"
+                    >
+                      <div class="card__pic">
+                        <img src="./images/works-item02.webp" alt="" />
+                      </div>
+                    </a>
+                  </article>
+                </li>
+
+                <li class="works__item">
+                  <article class="card">
+                    <a
+                      class="card__link"
+                      href="./work-single.html"
+                      aria-label="作品画像03の詳細を見る"
+                    >
+                      <div class="card__pic">
+                        <img src="./images/works-item03.webp" alt="" />
+                      </div>
+                    </a>
+                  </article>
+                </li>
+
+                <li class="works__item">
+                  <article class="card">
+                    <a
+                      class="card__link"
+                      href="./work-single.html"
+                      aria-label="作品画像04の詳細を見る"
+                    >
+                      <div class="card__pic">
+                        <img src="./images/works-item04.webp" alt="" />
+                      </div>
+                    </a>
+                  </article>
+                </li>
+
+                <li class="works__item">
+                  <article class="card">
+                    <a
+                      class="card__link"
+                      href="./work-single.html"
+                      aria-label="作品画像05の詳細を見る"
+                    >
+                      <div class="card__pic">
+                        <img src="./images/works-item05.webp" alt="" />
+                      </div>
+                    </a>
+                  </article>
+                </li>
+
+                <li class="works__item">
+                  <article class="card">
+                    <a
+                      class="card__link"
+                      href="./work-single.html"
+                      aria-label="作品画像05の詳細を見る"
+                    >
+                      <div class="card__pic">
+                        <img src="./images/works-item06.webp" alt="" />
+                      </div>
+                    </a>
+                  </article>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <button class="works__toggle" type="button" aria-pressed="false">
+            一時停止
+          </button>
+          <a class="btn" href="./works.html"
+            >more <span class="btn__arrow" aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about__inner">
+          <h2 class="about__title">About</h2>
+
+          <div class="about__content">
+            <img src="./images/about-thum-pic.webp" alt="" />
+            <p class="about__text">
+              アナタに寄り添える存在でいたい。ペンとアクリル絵の具で自分との向き合い方をコンセプトに表現しています。
+            </p>
+            <a class="btn" href="about.html"
+              >more <span class="btn__arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="news" id="news">
+        <div class="news__inner">
+          <h2 class="news__title">News</h2>
+          <div class="news__content">
+            <ul class="news__list">
+              <a href="#" class="news__link">
+                <li class="news__item post">
+                  <time class="post__date" datetime="2026-10-24">10.24</time>
+                  <p class="post__text">
+                    グループ展「絵のある生活 vol.56」開催
+                  </p>
+                </li>
+              </a>
+              <a href="" class="news__link">
+                <li class="news__item post">
+                  <time class="post__date" datetime="2026-08-04">08.04</time>
+                  <p class="post__text">第5回公募展「美術館アートロード」</p>
+                </li>
+              </a>
+            </ul>
+            <a class="btn" href="#"
+              >more <span class="btn__arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="rental" id="rental">
+        <div class="rental__inner">
+          <h2 class="rental__title">Rent・Buy</h2>
+          <div class="rental__content">
+            <p class="rental__text">
+              アートのサブスクリプションサービス「Casie」では、原画をレンタルいただけます。また、オンラインショップ「BASE」では原画をご購入いただけます。
+            </p>
+            <p class="rental__text">お好みの方法で、作品をお楽しみください。</p>
+            <a class="rental__link" href="#" target="_blank"
+              >Casie 作家ページを見る
+              <span class="rental__arrow" aria-hidden="true">→</span></a
+            >
+            <a class="rental__link" href="#" target="_blank"
+              >BASE ページを見る
+              <span class="rental__arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="order" id="order">
+        <div class="order__inner">
+          <h2 class="order__title">Order</h2>
+          <div class="order__content">
+            <p class="order__text">
+              ご希望のサイズやモチーフ、飾る空間の雰囲気に合わせて制作いたします。まずはお気軽にご相談ください。
+            </p>
+            <a
+              class="order__link"
+              href="https://forms.gle/GLRdWvHaswuYnX597"
+              target="_blank"
+              >オーダーのご相談
+              <span class="order__arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <nav class="footer__nav" aria-label="フッターナビゲーション">
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="index.html">Home</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="concept.html">Concept</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="works.html">Works</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="about.html">About</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#news">News</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#rental">Rent・Buy</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#order">Order</a>
+            </li>
+          </ul>
+        </nav>
+        <ul class="sns__list" aria-label="ソーシャルメディア">
+          <li class="sns__item">
+            <a
+              class="sns__link"
+              href="https://www.tiktok.com/@koedamasa_art"
+              target="_blank"
+              aria-label="TikTok"
+              >TikTok</a
+            >
+          </li>
+          <li class="sns__item">
+            <a
+              class="sns__link"
+              href="https://www.instagram.com/koeda_art"
+              target="_blank"
+              aria-label="Instagram"
+              ><img
+                src="./images/Instagram-icon.svg"
+                alt="インスタグラムのアカウントを見る"
+            /></a>
+          </li>
+          <li class="sns__item">
+            <a
+              class="sns__link"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=0inoue.miyu@gmail.com&su=お問い合わせ&body=お名前：%0D%0A内容："
+              target="_blank"
+              aria-label="メール"
+              ><img src="./images/mail-icon.svg" alt="メールを送る"
+            /></a>
+          </li>
+        </ul>
+        <small class="footer__copyright">© 2026 koeda</small>
+      </div>
+    </footer>
+    <script src="./js/works-marquee.js" defer></script>
+    <script src="./js/menu.js" defer></script>
+    <script src="./js/decorations.js" defer></script>
+  </body>
+</html>

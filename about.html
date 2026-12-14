@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="アーティストkoedaのプロフィールと活動情報です。"
+    />
+    <title>About | koeda</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/destyle.css/destyle.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.min.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a class="header__logo" href="index.html" aria-label="koeda トップ"
+          ><img src="./images/koeda-logo.svg" alt="koeda"
+        /></a>
+        <nav class="g-nav" aria-label="メインナビゲーション">
+          <ul class="g-nav__list">
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="index.html">Home</a>
+            </li>
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="concept.html">Concept</a>
+            </li>
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="works.html">Works</a>
+            </li>
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="about.html">About</a>
+            </li>
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="index.html#news">News</a>
+            </li>
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="index.html#rental">Rent・Buy</a>
+            </li>
+            <li class="g-nav__item">
+              <a class="g-nav__link" href="index.html#order">Order</a>
+            </li>
+          </ul>
+        </nav>
+        <details class="menu">
+          <summary class="menu__button">
+            <span class="menu__icon" aria-hidden="true"></span>
+          </summary>
+          <nav class="menu__nav" aria-label="モバイルナビゲーション">
+            <ul class="menu__list">
+              <li class="menu__item">
+                <a class="menu__link" href="index.html">Home</a>
+              </li>
+              <li class="menu__item">
+                <a class="menu__link" href="concept.html">Concept</a>
+              </li>
+              <li class="menu__item">
+                <a class="menu__link" href="works.html">Works</a>
+              </li>
+              <li class="menu__item">
+                <a class="menu__link" href="about.html">About</a>
+              </li>
+              <li class="menu__item">
+                <a class="menu__link" href="index.html#news">News</a>
+              </li>
+              <li class="menu__item">
+                <a class="menu__link" href="index.html#rental">Rent・Buy</a>
+              </li>
+              <li class="menu__item">
+                <a class="menu__link" href="index.html#order">Order</a>
+              </li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main class="page page--about">
+      <section class="page-heading" aria-label="About">
+        <h1 class="page-heading__title">About</h1>
+      </section>
+      <section class="artist-profile" aria-label="アーティストプロフィール">
+        <img
+          class="artist-profile__image"
+          src="./images/about-thum-pic.webp"
+          alt=""
+        />
+        <div class="artist-profile__content">
+          <p class="artist-profile__role">Artist</p>
+          <h2 class="artist-profile__name">虎枝 -koeda-</h2>
+          <p class="artist-profile__message">
+            アナタに寄り添える存在でいたい。
+          </p>
+          <p class="artist-profile__description">
+            ペンとアクリル絵の具で、自分の内面との向き合い方をコンセプトに描いています。
+          </p>
+          <p class="artist-profile__location">活動拠点：東海</p>
+        </div>
+      </section>
+      <section class="career" aria-label="経歴">
+        <h2 class="career__title">経歴</h2>
+        <p class="career__note">制作・展示に関する情報は順次更新します。</p>
+      </section>
+      <section class="service" aria-label="作品・制作について">
+        <article class="service__item" id="rental">
+          <p class="service__eyebrow">作品レンタル・購入</p>
+          <h2 class="service__title">Rent・Buy</h2>
+          <p class="service__text">
+            アートのサブスクリプションサービスCasieを通じて、原画のレンタルが可能です。
+            まずは日常の空間に飾ってみたい方や、季節に合わせて絵を掛け替えたい方におすすめです。また、オンラインショップ「BASE」では原画をご購入いただけます。
+          </p>
+          <a class="rental__link" href="index.html#rental" target="_blank"
+            >Casie 作家ページを見る
+            <span class="rental__arrow" aria-hidden="true">→</span></a
+          >
+          <a class="rental__link" href="#" target="_blank"
+            >BASE ページを見る
+            <span class="rental__arrow" aria-hidden="true">→</span></a
+          >
+        </article>
+        <article class="service__item" id="order">
+          <p class="service__eyebrow">制作のご依頼</p>
+          <h2 class="service__title">Order</h2>
+          <p class="service__text">
+            作品やイラスト制作のご依頼を承ります。内容についてご相談ください。
+          </p>
+          <a
+            class="order__link"
+            href="https://forms.gle/GLRdWvHaswuYnX597"
+            target="_blank"
+            >オーダーのご相談
+            <span class="order__arrow" aria-hidden="true">→</span></a
+          >
+        </article>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__inner">
+        <nav class="footer__nav" aria-label="フッターナビゲーション">
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="index.html">Home</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="concept.html">Concept</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="works.html">Works</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="about.html">About</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="index.html#news">News</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="index.html#rental">Rent・Buy</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="index.html#order">Order</a>
+            </li>
+          </ul>
+        </nav>
+        <ul class="sns__list" aria-label="ソーシャルメディア">
+          <li class="sns__item">
+            <a
+              class="sns__link"
+              href="https://www.tiktok.com/@koedamasa_art"
+              target="_blank"
+              aria-label="TikTok"
+              >TikTok</a
+            >
+          </li>
+          <li class="sns__item">
+            <a
+              class="sns__link"
+              href="https://www.instagram.com/koeda_art"
+              target="_blank"
+              aria-label="Instagram"
+              ><img
+                src="./images/Instagram-icon.svg"
+                alt="インスタグラムのアカウントを見る"
+            /></a>
+          </li>
+          <li class="sns__item">
+            <a class="sns__link" href="#" target="_blank" aria-label="メール"
+              ><img src="./images/mail-icon.svg" alt="メールを送る"
+            /></a>
+          </li>
+        </ul>
+        <small class="footer__copyright">© 2026 koeda</small>
+      </div>
+    </footer>
+    <script src="./js/menu.js" defer></script>
+    <script src="./js/decorations.js" defer></script>
+  </body>
+</html>
